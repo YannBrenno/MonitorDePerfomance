@@ -1,0 +1,18 @@
+﻿<Window x:Class="MemoryMonitorApp.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Configurações" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#F0F0F0">
+        <!-- Definindo um fundo claro para a janela -->
+        <StackPanel Margin="20">
+            <Label Content="Caminho de saída do log" FontWeight="Bold" FontSize="14"/>
+            <TextBox Name="LoginTextBox" Width="350" Height="30" Margin="0,5,0,10" Padding="5" FontSize="12"/>
+
+            <Label Content="Nomes dos Processos (separados por vírgula):" FontWeight="Bold" FontSize="14"/>
+            <TextBox Name="ProcessNamesTextBox" Width="350" Height="30" Margin="0,5,0,20" Padding="5" FontSize="12"/>
+
+            <Button Content="Salvar" Width="100" Height="30" Margin="10,10,10,0" Click="SaveButton_Click" Background="#007ACC" Foreground="White" FontWeight="Bold" FontSize="14" />
+        </StackPanel>
+    </Grid>
+</Window>
